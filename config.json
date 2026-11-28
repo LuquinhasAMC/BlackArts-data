@@ -1,4 +1,11 @@
 {
   "version": 3,
-  "updatedAt": "2026-11-28T00:34:00.547Z"
+  "updatedAt": "2026-11-28T00:34:00.547Z",
+  "dataUrls": {
+    "audio": "https://github.com/LuquinhasAMC/BlackArts-data/blob/main/audio.json",
+    "image": "https://github.com/LuquinhasAMC/BlackArts-data/blob/main/image.json",
+    "video": "https://github.com/LuquinhasAMC/BlackArts-data/blob/main/video.json",
+    "text": "https://github.com/LuquinhasAMC/BlackArts-data/blob/main/text.json",
+    "rows": "https://github.com/LuquinhasAMC/BlackArts-data/blob/main/rows.json"
+  }
 }
